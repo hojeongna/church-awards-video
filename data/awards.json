@@ -1,0 +1,135 @@
+{
+  "title": "2026 ○○교회 시상식",
+  "church": "○○교회",
+  "logo": "assets/logo/church.svg",
+  "logoIncludesName": false,
+  "emblem": "assets/logo/emblem.svg",
+  "opening": {
+    "line1": "올 한 해도",
+    "line2": "함께해 주셔서 감사합니다"
+  },
+  "awards": [
+    {
+      "title": "예배개근상",
+      "tagline": "한 해의 모든 주일을 함께한 분",
+      "icon": "calendar",
+      "effect": "calendar",
+      "count": 52,
+      "countUnit": "번의 주일",
+      "clue": "비가 와도 눈이 와도, 늘 같은 자리에",
+      "message": "빈틈없는 그 발걸음이\n우리의 예배를 든든하게 했습니다",
+      "winners": [
+        {
+          "name": "김은혜",
+          "role": "집사",
+          "photo": "assets/photos/kim_eunhye.jpg",
+          "focus": [
+            0.5,
+            0.35
+          ]
+        }
+      ]
+    },
+    {
+      "title": "섬김상",
+      "tagline": "보이지 않는 곳을 섬긴 손길",
+      "icon": "heart",
+      "effect": "spotlight",
+      "clue": "가장 먼저 와서 불을 켜고\n가장 나중에 문을 닫는 분",
+      "message": "그 따뜻한 손길 덕분에\n교회가 늘 포근했습니다",
+      "winners": [
+        {
+          "name": "이사랑",
+          "role": "권사",
+          "photo": "assets/photos/lee_sarang.jpg",
+          "focus": [
+            0.5,
+            0.34
+          ]
+        }
+      ]
+    },
+    {
+      "title": "새가족환영상",
+      "tagline": "처음 온 발걸음을 반갑게 맞은 사람",
+      "icon": "door",
+      "effect": "door",
+      "clue": "처음 오신 분의 이름을\n끝까지 기억하는 사람",
+      "message": "환한 웃음 하나로\n낯선 첫걸음을 가족으로 만들었습니다",
+      "winners": [
+        {
+          "name": "박믿음",
+          "role": "청년",
+          "photo": "assets/photos/park_mideum.jpg",
+          "focus": [
+            0.5,
+            0.34
+          ]
+        }
+      ]
+    },
+    {
+      "title": "찬양상",
+      "tagline": "찬양으로 예배를 환히 밝힌 목소리",
+      "icon": "music",
+      "effect": "sound",
+      "clue": "연습실의 불이 가장 늦게까지\n켜져 있던 이유",
+      "message": "그 목소리가 있어\n우리의 고백이 더 깊어졌습니다",
+      "winners": [
+        {
+          "name": "최소망",
+          "role": "청년",
+          "photo": "assets/photos/choi_somang.jpg",
+          "focus": [
+            0.51,
+            0.35
+          ]
+        }
+      ]
+    },
+    {
+      "title": "교사상",
+      "tagline": "다음 세대를 사랑으로 가르친 분",
+      "icon": "book",
+      "effect": "letters",
+      "clue": "아이들 생일을 하나도\n잊지 않는 선생님",
+      "message": "선생님의 사랑과 기도가\n아이들 마음에 씨앗이 되었습니다",
+      "winners": [
+        {
+          "name": "정기쁨",
+          "role": "선생님",
+          "photo": "assets/photos/jung_gippeum.jpg",
+          "focus": [
+            0.49,
+            0.34
+          ]
+        }
+      ]
+    }
+  ],
+  "grand": {
+    "title": "대상",
+    "subtitle": "올해의 섬김이",
+    "clues": [
+      "주방에서, 주차장에서, 병실에서",
+      "이름을 드러내지 않고, 조용히",
+      "한 해 내내 한결같이 섬긴 분"
+    ],
+    "message": "권사님이 계셔서\n올 한 해 우리 모두가 따뜻했습니다",
+    "winners": [
+      {
+        "name": "한온유",
+        "role": "권사",
+        "photo": "assets/photos/han_onyu.jpg",
+        "focus": [
+          0.5,
+          0.35
+        ]
+      }
+    ]
+  },
+  "finale": {
+    "line1": "모든 수상자 여러분,",
+    "line2": "축하합니다!"
+  }
+}

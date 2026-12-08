@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0.6" y2="1"><stop offset="0" stop-color="#fff0bd"/><stop offset="0.45" stop-color="#e6c06a"/><stop offset="0.75" stop-color="#b9842f"/><stop offset="1" stop-color="#eed28a"/></linearGradient></defs>
+  <path d="M104 452 V230 C104 146 172 76 256 52 C340 76 408 146 408 230 V452" fill="none" stroke="url(#g)" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M256 132 C262 214 274 230 340 240 C274 250 262 270 256 412 C250 270 238 250 172 240 C238 230 250 214 256 132 Z" fill="url(#g)"/>
+  <path d="M62 452 H450" stroke="url(#g)" stroke-width="18" stroke-linecap="round"/>
+</svg>
